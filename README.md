@@ -1,3 +1,5 @@
+STREAMLIT APP: https://customer-segmetation-victoryeric.streamlit.app/
+RENDER API URL:  https://customer-segmetation.onrender.com
 # Customer Segmentation and Business Intelligence System
 
 An unsupervised machine learning project that groups customers by **age, annual income and spending score**, so a business can see who its high-value customers are and market to each group differently.
