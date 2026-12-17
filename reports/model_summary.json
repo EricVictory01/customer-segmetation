@@ -1,0 +1,12 @@
+{
+  "n_customers": 200,
+  "n_clusters": 6,
+  "silhouette": 0.428,
+  "inertia": 133.9,
+  "pca_variance_2d": 0.776,
+  "features": [
+    "Age",
+    "Income",
+    "SpendingScore"
+  ]
+}

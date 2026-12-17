@@ -1,0 +1,8 @@
+# Everything needed to run the whole project locally (notebook, training, API, dashboard, tests)
+-r backend/requirements.txt
+-r frontend/requirements.txt
+matplotlib
+seaborn
+jupyter
+pytest
+httpx

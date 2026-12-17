@@ -1,0 +1,7 @@
+Cluster,Customers,Avg_Age,Avg_Income,Avg_Spending,Pct_Male,Share_%,Segment
+0,45,56.3,54.3,49.1,42.2,22.5,Mature Moderates
+1,39,26.8,57.1,48.1,35.9,19.5,Young Moderates
+2,33,41.9,88.9,17.0,57.6,16.5,Cautious High Earners
+3,39,32.7,86.5,82.1,46.2,19.5,Premium Spenders
+4,23,25.0,25.3,77.6,43.5,11.5,Young Trendsetters
+5,21,45.5,26.3,19.4,38.1,10.5,Budget Conscious
